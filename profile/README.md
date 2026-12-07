@@ -57,3 +57,4 @@ The Old Books is the reading series and Logos Demos is its publishing imprint. L
 - [india](https://github.com/the-old-books/india) — Reading editions of the Bhagavad Gita, Mahabharata, and Ramayana.
 - [rome](https://github.com/the-old-books/rome) — A reading edition of the Aeneid with Latin and English.
 - [seneh-nahas-hasen](https://github.com/the-old-books/seneh-nahas-hasen) — A reading edition about biblical Hebrew words for the burning bush, serpent, and ivory.
+- [the-old-books.github.io](https://github.com/the-old-books/the-old-books.github.io) — Source for the [organization’s GitHub Pages site](https://the-old-books.github.io/).

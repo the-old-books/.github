@@ -15,6 +15,7 @@ The Old Books is the reading series and Logos Demos is its publishing imprint. L
 
 # Repositories
 
+- [.github](https://github.com/the-old-books/.github) — The public organization profile and repository catalog.
 - [babylon](https://github.com/the-old-books/babylon) — Mesopotamian reading editions of Gilgamesh and Enuma Elish.
 - [china](https://github.com/the-old-books/china) — Eleven reading editions of Chinese classics with original texts, English translations, and passage references.
 - [dream](https://github.com/the-old-books/dream) — An illustrated edition of Dream of the Red Chamber with Chinese text and Joly’s English translation of chapters 1–56.
@@ -23,3 +24,4 @@ The Old Books is the reading series and Logos Demos is its publishing imprint. L
 - [greece](https://github.com/the-old-books/greece) — Reading editions of the Iliad and Odyssey with polytonic Greek and English.
 - [india](https://github.com/the-old-books/india) — Reading editions of the Bhagavad Gita, Mahabharata, and Ramayana.
 - [rome](https://github.com/the-old-books/rome) — A reading edition of the Aeneid with Latin and English.
+- [the-old-books.github.io](https://github.com/the-old-books/the-old-books.github.io) — Source for the [organization website](https://the-old-books.github.io/).
